@@ -14,7 +14,7 @@ python manage.py migrate
 python manage.py runserver 0.0.0.0:8000
 ```
 
-Open **http://127.0.0.1:8000/**
+Open **https://clinic-queue-manager-9me2.onrender.com**
 
 ## Screens
 
